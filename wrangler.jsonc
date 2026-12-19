@@ -1,0 +1,11 @@
+{
+  "name": "minha-agenda",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./dist"
+  },
+  "previews": {},
+  "build": {
+    "command": "node build.mjs"
+  }
+}
