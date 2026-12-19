@@ -4,5 +4,8 @@
   "assets": {
     "directory": "./dist"
   },
-  "previews": {}
+  "previews": {},
+  "build": {
+    "command": "node build.mjs"
+  }
 }
